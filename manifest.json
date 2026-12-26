@@ -1,0 +1,17 @@
+{
+  "name": "El-Boss",
+  "short_name": "El-Boss",
+  "description": "El-Boss — تشغيل المطعم: يوم المدير، المستندات، المعايير، والواقعات.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#6B1F2E",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
